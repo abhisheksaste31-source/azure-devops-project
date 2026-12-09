@@ -31,3 +31,5 @@ stages:
         action: deploy
         kubernetesServiceConnection: 'reyaaks-default'
         manifests: k8s-deployment.yaml
+        containers: |
+          reyadevopsacr1.azurecr.io/$(imageName):latest
